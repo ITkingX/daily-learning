@@ -24,7 +24,7 @@ jobs:
       - name: 执行抓取脚本
         env:
           WEBHOOK_URL: ${{ secrets.WEBHOOK_URL }}
-        run: python scripts/fetch_daily.py
+        run: python fetch_daily.py
 
       - name: 上传产出物
         if: always()
